@@ -1,5 +1,5 @@
 {
-  "name": "no-slop",
+  "name": "@dadwritestech/no-slop",
   "version": "0.1.0",
   "description": "Find AI-writing tells in prose. Each tell is measured against pre-ChatGPT human writing. Zero dependencies.",
   "bin": { "no-slop": "slop/cli.js" },

@@ -91,7 +91,7 @@ You can also run the checker yourself:
 
 ```bash
 node "${CLAUDE_PLUGIN_ROOT}/slop/cli.js" README.md
-npx no-slop README.md
+npx @dadwritestech/no-slop README.md
 ```
 
 A flagged phrase can stay when it is quoted text, a product name, or a

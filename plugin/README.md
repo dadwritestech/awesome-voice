@@ -35,9 +35,9 @@ To keep quoted bad examples in a document, wrap them:
 ## Command line
 
 ```bash
-npx no-slop README.md docs/*.md
-npx no-slop --max-grade B CHANGELOG.md
-cat draft.txt | npx no-slop -
+npx @dadwritestech/no-slop README.md docs/*.md
+npx @dadwritestech/no-slop --max-grade B CHANGELOG.md
+cat draft.txt | npx @dadwritestech/no-slop -
 ```
 
 `--max-grade B` exits 1 if any file grades worse than B, for CI. `--json`
@@ -53,6 +53,6 @@ that, F above. Most human READMEs get A or B. Most raw model output gets D or F.
 
 Codex, Cursor and other agents read `AGENTS.md` or rules files. Copy
 [SKILL.md](skills/no-slop/SKILL.md) into one of them, and run
-`npx no-slop` in CI to check the result.
+`npx @dadwritestech/no-slop` in CI to check the result.
 
 MIT licensed.

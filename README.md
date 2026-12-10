@@ -45,9 +45,9 @@ demand, and `/voice` to pick a brand voice. Details: [plugin/README.md](plugin/R
 ### 2. Command line
 
 ```bash
-npx no-slop README.md docs/*.md
-npx no-slop --max-grade B CHANGELOG.md   # exit 1 if worse than B
-cat draft.txt | npx no-slop -
+npx @dadwritestech/no-slop README.md docs/*.md
+npx @dadwritestech/no-slop --max-grade B CHANGELOG.md   # exit 1 if worse than B
+cat draft.txt | npx @dadwritestech/no-slop -
 ```
 
 Zero dependencies. Prints each tell with its line and the fix.

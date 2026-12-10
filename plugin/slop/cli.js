@@ -1,9 +1,9 @@
 #!/usr/bin/env node
 // slop: find AI-writing tells in prose files.
 //
-//   npx no-slop README.md docs/*.md
-//   npx no-slop --max-grade B CHANGELOG.md     # exit 1 if any file is worse than B (for CI)
-//   cat draft.txt | npx no-slop -
+//   npx @dadwritestech/no-slop README.md docs/*.md
+//   npx @dadwritestech/no-slop --max-grade B CHANGELOG.md     # exit 1 if any file is worse than B (for CI)
+//   cat draft.txt | npx @dadwritestech/no-slop -
 'use strict';
 const fs = require('fs');
 const { scan, grades } = require('./slop.js');
