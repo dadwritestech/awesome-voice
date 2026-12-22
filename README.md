@@ -56,7 +56,7 @@ Zero dependencies. Prints each tell with its line and the fix.
 
 ```yaml
 - uses: actions/checkout@v4
-- uses: dadwritestech/awesome-voice@main
+- uses: dadwritestech/awesome-voice@v0.2.0
   with:
     files: "*.md docs/**/*.md"
     max-grade: C

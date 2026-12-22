@@ -19,7 +19,7 @@ You get three things:
 
 - A hook. After the agent writes or edits a Markdown or text file, the hook scans what it wrote. If it finds tells, it sends the list back and the agent rewrites those lines. Code files are never checked.
 - A skill with the writing rules, so the agent avoids the tells in the first place.
-- `/slop <file>` to check a file by hand, and `/voice <name>` to add a brand voice from this repo to your project.
+- `/slop <file>` to check a file by hand, and `/voice <name>` to add one of the 35 voices in this repo to your project.
 
 To turn the hook off for a session, set `NO_SLOP=off`. To silence one tell or
 one folder for a project, list it in a `.slopignore` file:
