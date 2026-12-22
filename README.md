@@ -79,8 +79,9 @@ When you write any prose (docs, UI text, errors, release notes), follow VOICE.md
 
 ## The voices
 
-`no-slop` is the plain baseline. The rest follow a company's published style
-guide, so your docs can sound like theirs instead of like a chatbot.
+There are 30. `no-slop` is the plain baseline. The rest follow the published
+writing of a company, open source project or public body, so your docs can
+sound like theirs instead of like a chatbot.
 
 | Voice | Basis | In one line |
 |---|---|---|
@@ -94,6 +95,26 @@ guide, so your docs can sound like theirs instead of like a chatbot.
 | [GitLab docs](voices/gitlab-docs/VOICE.md) | Published guide | Concise task docs with a strict word list: select, not click. |
 | [Atlassian](voices/atlassian/VOICE.md) | Published guide | Bold and practical, with a wink only when things go well. |
 | [Red Hat docs](voices/red-hat/VOICE.md) | Published guide | Minimalist enterprise docs. No contractions, a check after every task. |
+| [Apple](voices/apple/VOICE.md) | Published guide | Informal, friendly docs. Click, press and drag each mean one thing. |
+| [GitHub Docs](voices/github-docs/VOICE.md) | Published guide | Plain, active product docs: person, not user. Click buttons, select checkboxes. |
+| [Monzo](voices/monzo/VOICE.md) | Published guide | Warm, plain bank writing. Wit stays in the marketing. |
+| [NHS](voices/nhs/VOICE.md) | Published guide | Calm, plain health information that speaks to you and avoids "should". |
+| [Adobe](voices/adobe/VOICE.md) | Published guide | Short, honest product copy with no exclamation marks, emoji or ampersands. |
+| [Intuit](voices/intuit/VOICE.md) | Published guide | Plain product writing for money and tax, with a strict word list. |
+| [Wikipedia](voices/wikipedia/VOICE.md) | Published guide | Encyclopedic and impersonal. Facts carry the argument. |
+| [MDN](voices/mdn/VOICE.md) | Published guide | Precise web reference with strict rules for numbers and code. |
+| [Kubernetes](voices/kubernetes/VOICE.md) | Published guide | Present-tense reference that names API objects exactly. |
+| [Docker docs](voices/docker/VOICE.md) | Published guide | Leads with the outcome. No hype, no hedging. |
+| [Ubuntu](voices/ubuntu/VOICE.md) | Published guide | Plain docs that write release names and UI labels the official way. |
+| [Elastic](voices/elastic/VOICE.md) | Published guide | Friendly but precise, with a tone that shifts by content type. |
+| [Grafana](voices/grafana/VOICE.md) | Published guide | Short, positive docs that speak to you, with a strict word list. |
+| [Python docs](voices/python-docs/VOICE.md) | Published guide | Affirmative reference prose, split by page type. No Latin abbreviations. |
+| [Django](voices/django/VOICE.md) | Published guide | Developer to developer, with no superlatives. Singular they. |
+| [Godot](voices/godot/VOICE.md) | Published guide | Written for readers new to English: active verbs and no filler. |
+| [18F](voices/18f/VOICE.md) | Published guide | Friendly U.S. government writing. The guide was archived in January 2025. |
+| [Homebrew](voices/homebrew/VOICE.md) | Published guide | British spelling, judgement over rules, no Oxford commas or em dashes. |
+| [PostgreSQL](voices/postgresql/VOICE.md) | Published guide | Terse error messages: one factual line, then detail and a hint. |
+| [Vue](voices/vue/VOICE.md) | Published guide | Starts with the problem and teaches one new idea at a time. |
 
 <!-- no-slop off -->
 The voices disagree with each other, and that's useful. GOV.UK bans negative
@@ -165,8 +186,11 @@ individual people.
 
 The voice files are unofficial. They describe public writing styles and aren't
 affiliated with or endorsed by GDS, Mailchimp, Intuit, Google, Microsoft,
-Stripe, Shopify, GitLab, Atlassian or Red Hat. All trademarks belong to their
-owners.
+Stripe, Shopify, GitLab, Atlassian, Red Hat, Apple, GitHub, Monzo, the NHS,
+Adobe, the Wikimedia Foundation, Mozilla, the Linux Foundation, Docker,
+Canonical, Elastic, Grafana Labs, the Python Software Foundation, the Django
+Software Foundation, the U.S. General Services Administration, or the Godot,
+Homebrew, PostgreSQL and Vue projects. All trademarks belong to their owners.
 
 ## License
 
