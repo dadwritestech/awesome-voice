@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="202" height="48" viewBox="0 0 202 48" role="img" aria-label="Score your text">
   <rect x="5" y="5" width="196" height="42" fill="#5d554a"/>
   <rect x="1" y="1" width="196" height="42" fill="#c4321f" stroke="#1d1a16" stroke-width="2"/>
-  <text x="99.0" y="27" text-anchor="middle" textLength="156" lengthAdjust="spacingAndGlyphs" font-family="'Courier Prime','Courier New',Courier,monospace" font-weight="700" font-size="16" fill="#fff">SCORE YOUR TEXT</text>
+  <text x="99.0" y="27" text-anchor="middle" textLength="156" lengthAdjust="spacingAndGlyphs" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-weight="700" font-size="15" fill="#fff">SCORE YOUR TEXT</text>
 </svg>
