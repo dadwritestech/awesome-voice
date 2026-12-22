@@ -79,8 +79,8 @@ When you write any prose (docs, UI text, errors, release notes), follow VOICE.md
 
 ## The voices
 
-There are 30. `no-slop` is the plain baseline. The rest follow the published
-writing of a company, open source project or public body, so your docs can
+There are 35. `no-slop` is the plain baseline. The rest follow the published
+writing of a company, open source project, newsroom or public body, so your docs can
 sound like theirs instead of like a chatbot.
 
 | Voice | Basis | In one line |
@@ -115,6 +115,11 @@ sound like theirs instead of like a chatbot.
 | [Homebrew](voices/homebrew/VOICE.md) | Published guide | British spelling, judgement over rules, no Oxford commas or em dashes. |
 | [PostgreSQL](voices/postgresql/VOICE.md) | Published guide | Terse error messages: one factual line, then detail and a hint. |
 | [Vue](voices/vue/VOICE.md) | Published guide | Starts with the problem and teaches one new idea at a time. |
+| [The Guardian](voices/guardian/VOICE.md) | Published guide | Active news prose with no exclamation marks. Global heating, not global warming. |
+| [BBC News](voices/bbc-news/VOICE.md) | Published guide | Facts first, opinions attributed. Names the day, never "yesterday". |
+| [Australian Government](voices/australian-government/VOICE.md) | Published guide | Plain government writing with digits from 2 up and spaced en dashes. |
+| [Canada.ca](voices/canada-ca/VOICE.md) | Published guide | Plain federal web writing: "may" for permission, "must" for the law. |
+| [IBM Carbon](voices/ibm-carbon/VOICE.md) | Published guide | Friendly interface copy in sentence case that rarely says please. |
 
 <!-- no-slop off -->
 The voices disagree with each other, and that's useful. GOV.UK bans negative
@@ -126,21 +131,71 @@ can't hold all of that. A file per voice can.
 
 ## Does a voice file change what the model writes?
 
-Measured on 2026-10-28 with `gemma-4-12b` on llama-server: 4 prompts, 2
-samples each, temperature 0.7, with and without the VOICE.md. Fit is 0 to 100
-and counts how closely the text follows the measurable rules in the file.
+Usually. 32 of the 35 voices scored higher with the file loaded, and the
+median gain was 10 points. Three scored lower.
+
+Each voice was tested with `gemma-4-12b` on llama-server: 4 prompts, 2 samples
+each, temperature 0.7, with and without the VOICE.md. Fit is 0 to 100 and
+counts how closely the text follows the measurable rules in the file.
 [Full report](results/results.md), [raw outputs](results/generations.jsonl).
+
+- **Banned phrases almost disappear.** Added up over all
+  35 voices, 100 hits without the files and 1 with them.
+- **So do emoji and most exclamation marks.** Half of the 8 baseline samples
+  had an emoji and half had an exclamation mark. Of the 280 voiced samples,
+  none had an emoji and 13 had an exclamation mark.
+- **Contractions are the weak spot.** 18 files ask for contractions. In 6 of
+  them the model used fewer with the file than without it. That's the main
+  reason Ubuntu, MDN and the Australian Government went down.
+
+<details>
+<summary>Scores for all 35 voices</summary>
 
 | Voice | Fit without | Fit with | Change | Banned-phrase hits |
 |---|---:|---:|---:|---|
-| Google developer docs | 82 | 96 | +14 | 11 → 0 |
+| Apple | 71 | 98 | +27 | 4 → 0 |
+| BBC News | 75 | 100 | +25 | 0 → 0 |
+| Docker docs | 77 | 99 | +22 | 4 → 0 |
+| PostgreSQL | 81 | 100 | +19 | 2 → 0 |
+| The Guardian | 81 | 100 | +19 | 0 → 0 |
+| Wikipedia | 82 | 100 | +18 | 0 → 0 |
+| Shopify Polaris | 81 | 97 | +16 | 8 → 1 |
+| Google developer documentation | 82 | 96 | +14 | 11 → 0 |
+| Kubernetes docs | 86 | 100 | +14 | 6 → 0 |
+| Red Hat docs | 85 | 99 | +14 | 0 → 0 |
+| No slop | 83 | 96 | +13 | 10 → 0 |
+| IBM Carbon | 83 | 96 | +12 | 4 → 0 |
 | Stripe docs | 83 | 95 | +12 | 8 → 0 |
+| Django docs | 86 | 97 | +11 | 2 → 0 |
 | GOV.UK | 87 | 98 | +11 | 7 → 0 |
 | Microsoft | 86 | 97 | +11 | 1 → 0 |
+| 18F | 86 | 96 | +10 | 5 → 0 |
+| Atlassian | 88 | 98 | +10 | 2 → 0 |
+| GitLab docs | 84 | 94 | +10 | 8 → 0 |
+| Intuit | 76 | 86 | +10 | 4 → 0 |
+| Elastic docs | 89 | 98 | +9 | 6 → 0 |
 | Mailchimp | 88 | 97 | +9 | 0 → 0 |
+| Grafana docs | 89 | 96 | +7 | 0 → 0 |
+| Adobe Spectrum | 83 | 89 | +6 | 0 → 0 |
+| Monzo | 90 | 96 | +6 | 0 → 0 |
+| NHS | 93 | 98 | +5 | 0 → 0 |
+| Godot docs | 95 | 99 | +4 | 4 → 0 |
+| Vue docs | 97 | 100 | +3 | 2 → 0 |
+| Canada.ca | 88 | 89 | +1 | 0 → 0 |
+| GitHub Docs | 97 | 98 | +1 | 2 → 0 |
+| Homebrew | 99 | 100 | +1 | 0 → 0 |
+| Python docs | 99 | 100 | +1 | 0 → 0 |
+| Australian Government | 81 | 78 | -3 | 0 → 0 |
+| MDN Web Docs | 90 | 87 | -3 | 0 → 0 |
+| Ubuntu docs | 81 | 75 | -6 | 0 → 0 |
 
-Half of the baseline samples had an exclamation mark and half had an emoji.
-None of the voiced samples did.
+</details>
+
+Differences of a few points mean little. The baseline is 8 samples from
+2026-10-28, shared by every voice. Five voices were sampled that day and the
+other 30 on 2026-12-22. A second baseline from 2026-12-22 scored 1.5 points
+lower on average, and up to 8 points lower for a single voice. Voices with few
+measurable rules, such as Ubuntu and Intuit, swing the most.
 
 <!-- no-slop off -->
 
@@ -189,8 +244,10 @@ affiliated with or endorsed by GDS, Mailchimp, Intuit, Google, Microsoft,
 Stripe, Shopify, GitLab, Atlassian, Red Hat, Apple, GitHub, Monzo, the NHS,
 Adobe, the Wikimedia Foundation, Mozilla, the Linux Foundation, Docker,
 Canonical, Elastic, Grafana Labs, the Python Software Foundation, the Django
-Software Foundation, the U.S. General Services Administration, or the Godot,
-Homebrew, PostgreSQL and Vue projects. All trademarks belong to their owners.
+Software Foundation, the U.S. General Services Administration, Guardian News &
+Media, the BBC, the Australian Government, the Government of Canada, IBM, or the
+Godot, Homebrew, PostgreSQL and Vue projects. All trademarks belong to their
+owners.
 
 ## License
 
